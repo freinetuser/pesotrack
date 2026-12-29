@@ -1,24 +1,44 @@
 {
+  "id": "/pesotrack/",
   "name": "PesoTrack",
   "short_name": "PesoTrack",
   "description": "Controle de peso com Coach IA offline, notas e linha do tempo. Desenvolvido por Thales Nizolli.",
-  "start_url": "./index.html",
+  "lang": "pt-BR",
+  "start_url": "/pesotrack/index.html",
+  "scope": "/pesotrack/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#020b1c",
   "theme_color": "#031126",
+  "categories": [
+    "health",
+    "fitness",
+    "lifestyle"
+  ],
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
